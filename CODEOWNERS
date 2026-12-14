@@ -1,0 +1,3 @@
+# CODEOWNERS тела «lean-canon» — владельцы обязательны к ревью
+*       @rtynbirf
+/.github/  @rtynbirf
